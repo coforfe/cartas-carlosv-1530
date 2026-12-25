@@ -87,3 +87,29 @@ se oviese de hazer… por nuestra parte no aya falta… al dicho musiur de Prat�
 - **Comprobado:** la tabla sacada solo de abril lee la carta de julio, que no se había usado. Es la clave de las dos cartas.
 - **Inferido:** en julio la «c» falta casi siempre («prin_ipes», «_omo»): algún signo de julio que no aparece en abril (seguramente `u`) vale «c». Es edición, no cambia la prueba.
 - **Límite:** quedan por fijar los signos raros, los supuestos nulos y la división en palabras. Falta la revisión de una persona experta.
+
+## Lectura comentada (2026-12-25)
+
+Escrita en `lectura_carta_1530.md` (español) y `lectura_carta_1530.en.md` (inglés), con la tabla de edición v2 (`analisis/edicion_1530.py`; salida literal en
+`resultados/edicion_v2_abril.txt` y `..._julio.txt`). La tabla sellada no se ha tocado.
+
+Cambios de edición sobre la tabla sellada, cada uno con su motivo en el script:
+
+| Signo | Sellada | Edición | Motivo | Grado |
+|:---:|:---:|:---:|:---|:---:|
+| `D` | a | y | «_ joyas», «_ que», «a_a» = aya | probable |
+| `E` | d | z | «ha_er», «hi_iese» | probable |
+| `u` | sin valor | c | «prin_ipes», «re_ebimiento» (solo en julio) | probable |
+| `Q` | sin valor | r | «_ecebir», «fuente_abia» | probable |
+| `J`, `G` | sin valor | s | «francese_», «co_as» | probable |
+| `S` | sin valor | ñ | «se_alo», «se_aladas» | probable |
+| `Ln` | sin valor | x | «e_presamente», «de_eis», «venta_a» | probable |
+| `6t` | sin valor | d | «calida_» | dudoso |
+| `ben` | sin valor | el rey de Francia | palabra entera, por el sentido | conjetura |
+| `en` | sin valor | la emperatriz | palabra entera, por el sentido | conjetura |
+| `GT` | sin valor | — | parece una fecha; sin leer | sin leer |
+
+- **Comprobado:** con la tabla v2 las dos cartas se leen de corrido, salvo media docena de huecos marcados.
+- **Inferido:** abril trata del dinero del rescate, el ensaye, las prórrogas, la espera de los príncipes y la gente de Bayona; julio, del lugar del canje (arenal o
+  canal del Bidasoa) y de los avisos de gente de guerra en la frontera.
+- Sin publicar ni enviar. Falta la revisión por una persona experta.

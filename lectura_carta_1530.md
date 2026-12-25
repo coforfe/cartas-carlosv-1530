@@ -1,0 +1,146 @@
+# Carlos V al condestable de Castilla, 21 de abril y 8 de julio de 1530: lectura
+
+Biblioteca Nacional de España, Mss/991, ff. 457v-460v (carta de Dulcet, 21 de abril, también a Luis de Praet) y ff. 548r-549v (carta de Augsburgo, 8 de julio).
+Lectura del 2026-12-25 con la tabla de edición v2 (`analisis/edicion_1530.py`). Falta que la revise una persona experta. No hemos encontrado ninguna lectura anterior.
+
+- **En negrita, lo que va cifrado**, ya leído. En letra normal, las frases que la carta trae en claro.
+- `[ ]`: completado por el sentido (letra que tapa el margen, signo sin valor o letra que falta). `(?)`: dudoso. En cursiva y entre corchetes, signos que valen
+  una palabra entera y cuyo valor se ha deducido del contexto.
+- La puntuación, las mayúsculas, los acentos y la separación de palabras son nuestros. La salida literal: `python3 -I analisis/edicion_1530.py . abril` (o `julio`).
+- De la carta de abril solo se dan los párrafos que llevan cifra. El principio (f. 457r) y el final (ff. 460v-461r), todo en claro, no se han transcrito aquí.
+
+## Carta del 21 de abril de 1530 (Dulcet)
+
+Las joyas y prendas, y las escripturas de la indemnidad y otras que se nos han de entregar por parte del Rey de Francia, **se [h]an de recebir en Bayona** (?) y ponerse
+en los **cofres con el dinero**. Y que a vos os parece que será bien que se haga así, porque en el punto que **los príncipes han de ser p[u]estos en libertad** no se podrían
+mirar ni ver como convernía para satisfazeros bien dellas. Paréce[me] bien, por la misma razón, **que se haga así**: que, habiéndolas primero visto, reconocido y mirado vos,
+musior de Praet, y el **secretario Des Bares**, o el uno de vosotros, Álvaro de Lugo reciba las que le **entregaren, y las meta y guarde en los cofres juntamente con el
+dinero**. Proveeréis que se haga así, que yo envío a mandar a Álvaro de Lugo que en esto y en lo demás que a él toca haga y cumpla lo que vosotros le dixierdes y
+ordenáredes.
+
+Lo del recebir el dinero, pesarlo, reconocerlo y guardarlo, y dar cuenta dél y de las joyas y escripturas que recibiere, ha de ser **a su cargo, y no al vuestro**; y
+vosotros habéis de ser, y yo os terné, por descargados **con las obligaciones que el dicho Alvar[o] de Lugo** ha de hazer y otorgar conforme a las minutas que con el
+despacho postrero os envié, **el cual ha de ser obligado a recebir**, pesar, reconocer y guardar el dicho dinero, y dar cuenta dello y de las joyas y escripturas que en la
+forma susodicha recibiere, **desde el p[un]to que se metiere y fuere puesto en los cofres hasta la ribera del agua**, donde se ha de meter **en el batel para pasarlo a
+Fuenterrabía**. Y después de ser puesto en él, y dende en adelante, por manera que tomándolo vosotros, habiéndolo **descargado en la parte de Fuenterrabía**, las dichas
+obligaciones del dicho **Álvaro de Lugo, con solas ellas** seréis descargados de lo que a esto toca, y no será más a cargo vuestro, aunque después **faltase alguna cosa
+dello**. Pero porque en la guarda y buen recaudo **del dicho dinero y joyas y escripturas será menester que haya** muy gran cuidado y vigilancia, proveeréis que al dicho
+Álvaro de Lugo se le dé para ello **la gente y las otras cosas que serán necesarias**; y que al tiempo de **pasarlo en la barca y descargarlo en tierra**, en la parte de
+**Fuenterrabía**, y en ponerlo en **seguridad**, haya toda buena providencia y recaudo, como de vuestra prudencia lo confiamos.
+
+**En lo de la diferencia de la manera que se ha de hazer el ensay de la moneda, los medios** que en nuestro nombre habéis **ofrecido** me parecen muy justos y razonables.
+Trabajad de **concertarlo** de la manera que vierdes que más convenga y más provechoso y menos dañoso sea, que yo os remito lo que en esto se debe hazer, porque de acá,
+estando ausente, no se podría dar tan buen parecer como allá, estando presentes y teniendo allá **los maestros: lo podréis ver [y] tomar**.
+
+Lo que ha pasado entre vos el condestable y **el gran maestre de Francia** por cartas y terceras personas, y lo que le enviastes a dezir cerca de **los poderes** para
+**que os viésedes**, me parece bien; estoy seguro que en todo haréis lo que conviene.
+
+Quanto a lo de **prorrogar el término, en caso que dentro del término de la prorrogación que está hecha no se cumpla lo asentado, he visto todo lo que ambos dezís**,
+y me ha parecido muy bien, que es mirado y considerado como de vuestra prudencia y buen juizio en todas las cosas se espera.
+
+**Yo he hablado acá con el embajador del rey de Francia sobre esto, y le he dicho en efeto que bien sa[be] cómo, por continuar el amor y deudo que entre nos y el rey de
+Francia hay,** he venido en otorgar y hazer algunas cosas que de su parte me han sido pedidas **fuera de la capitulación; y que, pues ha dicho y dize que tiene el dinero
+presto, al rey de cumplir** (?), **que yo deseo, porque todos vean que nuestra amistad y deudo** se continúa y no se vea causa **[p]or la dilación del cumplimiento
+[p]ara que se hable en otras cosas**, con toda brevedad se efetúe **lo asentado. Pro[me]tió que todavía os escreviría que**, [si] hubiese necesidad de alguna
+**prorrogación, que [la] concediésedes**, teniendo respeto a la brevedad **del cumplimiento**.
+
+Y porque mi voluntad es que en esta negociación se haga por nuestra parte todo aquello que hubiere lugar, **para que no haya causa que por ninguno se pueda dezir que
+faltamos en cosa ninguna, y según el estado de nuestros negocios conviene a nuestro servicio no dar lugar a que en esto haya rompimiento**, habiéndolo muy bien mirado y
+platicado, **ha parecido que será bien que, si por parte del dicho rey de Francia se pidiere más prorrogación, que se le debe dar; y así lo hazed, por el tiempo que os
+pareciere que** se puede hazer, teniendo respeto **a que sea el más breve** que pudierdes. Lo cual os remito para que lo hagáis como vierdes que más convenga, procurando
+por todos buenos medios que **durante el tiempo que se prorrogare aparejen y tengan prestas todas las cosas que por su parte se han de cumplir**, para que no haya
+**más dilación** ni necesidad de **otra prorrogación**. Lo cual todo habéis de hazer y tratar **por tales medios que no se les dé ocasión de sospecha de rotura, y
+dándoles a entender que la dilación deste negocio causa lo que por su parte se ha de hazer, y no por la nuestra, pues de mi parte estáis vosotros aparejados** para
+hazer lo que conviene. Y los **príncipes ha tantos días que están en camino**.
+
+Lo que vos el dicho condestable dezís que proveístes, que el marqués vuestro hermano, **que quedó con los príncipes, parase y se detuviese en el camino**, pues hasta que
+esté concertado y dada orden en lo que se ha de hazer no es bien **que vengan a Fuenterrabía para estar esperando allí**; pero durante el tiempo que está **prorrogado, ni
+en el que, más conforme a lo que he dicho, se prorrogare, parece que no deben** en ninguna manera ser **tornados atrás de donde hubieren llegado. Y no siendo el lugar en
+que al presente están tal** que satisfaga a vos el condestable para **la seguridad de los dichos príncipes**, será más conveniente y menos **sospechoso pasarlos más
+adelante, al lugar [y] parte** donde os parecerá que estarán con más seguridad y buen recaudo. Lo cual os remito para que lo proveáis como vierdes que más convenga.
+
+En lo que toca a los **franceses que van a verlos, parece que la comunicación general de[l]los será bien escusarla** por los mejores medios que a vos el condestable
+pareciere, de manera que no pueda traer inconveniente **de sospecha**. Y también os remito lo que toca **[a] los servidores de los dichos príncipes, para que veáis los
+que de[l]los se deben quitar o dexar, para que estén con e[l] buen servicio que es razón y con la seguridad que convenga.**
+
+**La cristianísima reina, pues ha llegado a Vitoria, parece que debe esperar allí.**
+
+El memorial que me enviastes de **la gente que está en Bayona he visto, y paréceme que es mucha, y que, como de vuestro**, por la manera que mejor os pareciere, debéis
+**hablar al gran maestre de Francia para que haga [a]partar de allí la que está demasiada, pues después que les sean entregados los príncipes podrá tener la que
+quisiere. Y en lo de la gente que ha de haber** de la una parte y de la otra **al tiempo de la entrega y deliberación de[l]los y del cumplimiento de lo demás**, yo os
+remito lo que se debe hazer, para que lo miréis y hagáis y proveáis como vierdes que más convenga a la seguridad y buen efeto dello.
+
+En lo que toca a las personas que con vosotros se han de hallar en la entrega de los dichos príncipes, yo remito a vosotros que escojáis las que vierdes que para cosa de
+tal calidad e importancia serán menester.
+
+En lo que vos el condestable dezís que os parece que sería buen medio que **el dinero se entregase y recibiese en dos vezes, y así también los príncipes: primero el
+duque y después el delfín**, lo mismo me parece a mí. Allá, pues estáis presentes a todo lo que se ha de hazer, veréis y procuraréis y haréis lo que mejor sea en esto
+y en todo.
+
+En lo que vos el condestable dezís que musior de Praet os dixo que se habían **de hazer protestaciones de las cosas que quedasen por cumplir**, y que os escrevía
+particularmente **en qué cosas** y cómo se ha de hazer: porque vos, musior de Prat, estáis informado de todo lo que cerca desto y de lo demás se ha de hazer, ambos lo
+comunicaréis y veréis lo que conviene, y haréis lo que os pareciere que sea necesario.
+
+Quanto a lo que asimismo vos el condestable dezís, que **al bien de la negociación convernía que yo no concediese a los franceses ninguna moderación** ni otra cosa
+alguna de lo que se ha de hazer, y que […].
+
+Quanto a lo que vos el dicho condestable dezís, **que, dando alguna cantidad de dineros a algunas personas de los franceses, se podría enderezar lo que conviniese a
+nuestro servicio: paréceme que los franceses no [son] tan fáciles para atraerlos por estas maneras, y especialmente en cosa de tanta importancia; y que, si se
+entendiese [o] sintiese la materia, podría traer inconveniente.**
+
+## Carta del 8 de julio de 1530 (Augsburgo)
+
+Empieza en claro: ha llegado otra carta del Condestable cuando ya estaba escrita la que va con ésta, y el Emperador agradece su cuidado («como de quien vos sois se espera»).
+
+He visto todo lo que me escrevís, **y los medios que procurábades para que lo de la restitución de los príncipes y el recebimiento del dinero y de las otras cosas se
+hiziese con venta[j]a nuestra** me han parecido muy bien, especialmente **lo de echarles la canal a la parte de Francia, y que el trueque se hiziese en el arenal de la
+parte de Fuenterrabía**.
+
+Por las consideraciones que habéis escripto no os he respondido a lo que cerca desto dezís, **que para en caso que los franceses pidiesen e insistiesen en que el dicho
+trueque se hiziese en medio de la canal, y no en el dicho arenal, os enviase expresamente a mandar lo que se debiese hazer; porque**, quando recebí vuestras cartas de 25
+de mayo, en que primeramente **me lo escrevistes, teníades concertado que la entrega se hubiese de hazer a qu[in]ze de junio**, y quedaban tan pocos días **ha[s]ta el
+término, que no pudiera [ll]egar el correo aunque bolase**.
+
+Por esto en la carta que va con ésta dexaba de tocar en esta materia, creyendo que **se habría concluido e[l] negocio en el dicho día asign[a]do para ello. Y como quiera
+que [t]ambién es pasado el término d[e] la prorrogación postrera, que [se] alargó y señaló para 27 de ju[n]io**, y estando las cosas tan adelante como estaban, tengo por
+cierto que se habrá acabado como conviene.
+
+**Porque [e]n vuestra carta de [*fecha*] del pasad[o] dezís que, si los franceses ins[i]stiesen en el dicho punto de pedir que el trueque se hiziese en la dicha canal,
+no vendríades [en] ello, porque sería con venta[j]a suya, y que en este caso, no queriendo venir en que se hiziese en el arenal de la parte de Fuenterrabía, haríades
+bolver los príncipes hazia atrás, aunque hubiesen venido a Fuenter[ra]bía; porque, si quando ésta [re]cibierdes no estuviese [el negocio] concluido, no dexéis de dar[le]
+fin por no saber mi voluntad cerca de lo susodicho, me ha [p]arecido responderos a ello y declararos que aquélla es que, cumpliendo el [*rey de Francia*] lo que es
+obligado, según tengo escrito, por nuestra parte no haya falta en cosa alguna de lo que a nos toca de hazer y cumplir. Y que, pues esto es así,** vos y musior de Prat
+tenéis nuestros poderes bastantes para todo lo que en ese negocio se debiere hazer, **concertéis ambos lo que toca al dicho punto de hazerse el trueque en el arenal o en
+la canal, tomando para ello el parecer de las personas que estuvieren señaladas para ir en el barco**, pues son tales que lo sabrán bien considerar y mirar; y hagáis y
+executéis en esto y en lo demás lo que **al dicho musiur de Prat y a la mayor parte os pareciere que conviene y se debe hazer para la buena execución y efeto de ese
+negocio, de tal manera que, cumpliendo el dicho [*rey de Francia*] y sus comisarios lo que a él toca, según dicho es, por nuestra parte no haya falta ni dilación
+ninguna en lo que nos somos obligados**. Que, haziéndolo de la manera que he dicho, cierto soy que será como conviene, **y yo os terné por descargado.**
+
+**Mucho os agradezco el aviso que me dais de lo que entendéis que se haze gente de guerra en esas fronteras de Francia, y el cuidado que tenéis de apercebir y preparar lo
+que conviene. Y fue muy bien hazerlo saber a la [*emperatriz*]**, para que mande proveer lo que sea necesario, y también **al conde de Alcaudete, para que esté
+apercebido y no se ausente de Pamplona ni venga acá, porque la falta que su persona podría hazer allí, si alguna novedad se ofreciese… Él me ha escrito lo mismo que vos
+de los avisos que tiene, y que escrivió a la [*emperatriz*] haziéndoselo saber, y lo que le parecía que se debía proveer. Seguro estoy que, siendo la cosa de la calidad
+que es,** se terná allá cuidado de lo que conviene, y bien sé que éste no os falta a vos. Y así os ruego mucho que **miréis y tengáis [m]uy gran aviso e inteligencia
+para saber y entender lo que hazen en Francia y el fin que tienen, y proveáis y hagáis en lo que fuere menester lo que se pudiere, como de vos lo confiamos.**
+
+**De lo que toca a la fortificación de […]uila (?) y San Sebastián**, terne­mos cuidado y lo mandaremos proveer. Vos lo dezís muy bien, y os lo agradecemos mucho.
+
+Sigue en claro: el Emperador le asegura su voluntad de hacerle merced. «De Agusta a viij de jullio de Dxxx». Firma «Yo el Rey» y refrenda Cobos.
+
+## Notas
+
+- **El asunto** (datos conocidos de la historia, NO VERIFICADOS aquí). La paz de Cambrai (1529) fijó el rescate de los hijos de Francisco I, rehenes en Castilla desde 1526: dos millones de escudos, más joyas, escrituras
+  y otras prendas. Las cartas tratan de cómo recibir y guardar el dinero, del ensaye de la moneda, de las prórrogas y de dónde hacer el canje: en el arenal de
+  Fuenterrabía o en medio del río Bidasoa («la canal»). El canje se hizo el 1 de julio de 1530 en el Bidasoa; la carta de julio se
+  escribió sin saberlo todavía.
+- **Personas** (inferido por el contexto; NO VERIFICADO): *el duque* y *el delfín* son Enrique, duque de Orleans, y Francisco, delfín de Francia. *La cristianísima
+  reina* es Leonor de Austria, hermana de Carlos V y nueva reina de Francia. *El gran maestre de Francia*, Anne de Montmorency. *Musior de Praet* o *de Prat*, Luis de
+  Praet, consejero flamenco del Emperador. *El conde de Alcaudete*, virrey de Navarra en Pamplona. *El marqués vuestro hermano*, un hermano del Condestable que
+  acompañaba a los príncipes. *Des Bares*, un secretario francés sin identificar. *La [emperatriz]*: Isabel de Portugal, gobernadora en ausencia del Emperador.
+- **Palabras enteras.** Dos signos de julio valen una palabra entera: `ben` aparece donde hace falta «el rey de Francia» y `en` donde hace falta «la emperatriz».
+  Es una conjetura por el sentido, no por una tabla de la época.
+- **Los cuatro supuestos nulos** (`4`, `Lt`, `p=`, `B`) aparecen casi siempre al principio o al final de un pasaje cifrado. Al quitarlos, el texto sigue sin huecos, lo
+  que apoya que no valen nada (inferido).
+- **«se [h]an de recebir en Bayona»**: el signo transcrito como `+` (b) y otro ilegible; se completa por el sentido.
+- **«al rey de cumplir»**: el orden de las palabras es extraño; puede faltar un signo. Dudoso.
+- **«[…]uila (?) y San Sebastián»**: el principio del nombre es un signo que en otros sitios vale «s»; no se ha identificado el lugar.
