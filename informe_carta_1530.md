@@ -80,3 +80,10 @@ Tabla sellada en `analisis/tabla_1530.py` (la de la prueba 2, sin retocar). Scri
 
 **Antes de mirar:** se aplica la tabla tal cual a la carta de julio; los signos que no estén en la tabla se dejan como hueco. Control negativo: los mismos signos de julio
 barajados. **Predicción: cobertura de 0,50 o más en julio, y el control barajado por debajo de 0,35. Lo refuta:** julio por debajo de 0,50.
+
+**Resultado:** cobertura en julio **0,61** (hacía falta 0,50); con los signos barajados, **0,16**. **Predicción cumplida.** De 2.298 signos de julio, 83 no tienen valor en la tabla.
+El texto sale corrido, sin retocar nada: «que el trueque se hiziese en el arenal de la parte de Fuente[rrabía]… en medio de la canal… teniades concertado que la entrega
+se oviese de hazer… por nuestra parte no aya falta… al dicho musiur de Prat… el buen efeto de ese negocio…».
+- **Comprobado:** la tabla sacada solo de abril lee la carta de julio, que no se había usado. Es la clave de las dos cartas.
+- **Inferido:** en julio la «c» falta casi siempre («prin_ipes», «_omo»): algún signo de julio que no aparece en abril (seguramente `u`) vale «c». Es edición, no cambia la prueba.
+- **Límite:** quedan por fijar los signos raros, los supuestos nulos y la división en palabras. Falta la revisión de una persona experta.
