@@ -113,3 +113,8 @@ Cambios de edición sobre la tabla sellada, cada uno con su motivo en el script:
 - **Inferido:** abril trata del dinero del rescate, el ensaye, las prórrogas, la espera de los príncipes y la gente de Bayona; julio, del lugar del canje (arenal o
   canal del Bidasoa) y de los avisos de gente de guerra en la frontera.
 - Sin publicar ni enviar. Falta la revisión por una persona experta.
+
+## Página de GitHub (2026-12-25)
+
+Preparada en local, sin publicar: README en inglés y en español, tres figuras recortadas de las fotos de la BNE, la clave generada desde la tabla de edición y las licencias
+(MIT para el código, CC BY 4.0 para lo demás). **Comprobado:** al repetir las pruebas 2 y 3 salen los mismos archivos, sin un byte de diferencia; huellas en `resultados/SHA256SUMS`.
