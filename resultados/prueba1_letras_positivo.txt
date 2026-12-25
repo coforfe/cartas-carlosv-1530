@@ -1,0 +1,2 @@
+positivo signos 3224 puntos por grupo de 4: [np.float64(-3.915), np.float64(-3.915), np.float64(-4.101), np.float64(-4.138), np.float64(-4.175), np.float64(-4.189), np.float64(-4.194), np.float64(-4.194), np.float64(-4.215), np.float64(-4.221), np.float64(-4.221), np.float64(-4.221)]
+aciertos (peso): 0.977

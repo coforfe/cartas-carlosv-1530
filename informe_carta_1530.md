@@ -30,3 +30,19 @@ Imágenes descargadas y comprobadas (`datos/PROCEDENCIA.md`). Las dos cartas est
 1. Transcribir las dos cartas, con formas base y marcas por separado, y las frases en claro.
 2. Sacar la clave con la carta de abril. La de julio queda reservada para comprobarla.
 3. Sellar la clave antes de abrir la reserva.
+
+## Primer tanteo: ¿una letra por signo? (2026-12-25, solo con la carta de abril)
+
+Script `analisis/buscar_clave.py` (semilla 20300001). Se busca una tabla «cada signo vale una letra; una letra puede tener varios signos», tomando como nulos `4`, `Lt`, `p=` y `B`.
+Puntuación: grupos de cuatro letras del *Quijote*. Era un tanteo, sin predicción sellada.
+
+| Texto | Puntos por grupo de 4 | Resultado |
+|:---|:---:|:---|
+| Control positivo: castellano cifrado igual, con los mismos huecos | -3,92 | recupera el 98 % de las letras |
+| La carta de abril | -3,95 | «ses dee ses eres…»: sin sentido |
+| Control negativo: los signos de abril barajados | -4,65 | sin sentido |
+
+- **Comprobado:** el método funciona cuando la cifra es de una letra por signo, y en la carta no da texto.
+- **Inferido:** la carta no es una simple sustitución letra a letra. Es probable que mezcle letras con sílabas o palabras enteras (muchos signos llevan una «o» volada,
+  como `Lº`, `Aº` o `mº`, que en otras cifras de la época marca una sílaba o una palabra). Falta probarlo.
+- La reserva (julio) sigue sin abrir.
