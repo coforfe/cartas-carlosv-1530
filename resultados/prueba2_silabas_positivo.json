@@ -1,0 +1,21 @@
+{
+ "prueba": 2,
+ "variante": "silabas",
+ "modo": "positivo",
+ "semilla": 20300002,
+ "signos": 3224,
+ "puntos": [
+  -3.79,
+  -3.7917,
+  -3.7941,
+  -3.8,
+  -3.8044,
+  -3.8105,
+  -3.8164,
+  -3.8429,
+  -3.8544,
+  -3.8671
+ ],
+ "cobertura": 0.595,
+ "aciertos_signos": 0.0
+}

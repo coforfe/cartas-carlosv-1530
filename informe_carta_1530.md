@@ -46,3 +46,21 @@ Puntuación: grupos de cuatro letras del *Quijote*. Era un tanteo, sin predicci�
 - **Inferido:** la carta no es una simple sustitución letra a letra. Es probable que mezcle letras con sílabas o palabras enteras (muchos signos llevan una «o» volada,
   como `Lº`, `Aº` o `mº`, que en otras cifras de la época marca una sílaba o una palabra). Falta probarlo.
 - La reserva (julio) sigue sin abrir.
+
+## Prueba 2 · ¿letras y sílabas? (2026-12-25, solo con la carta de abril)
+
+Script `analisis/prueba_letras_silabas.py`, semilla 20300002. Dos variantes: «letras» (un signo = una letra, varias por letra) y «sílabas» (un signo = una letra o
+una de las 16 parejas de letras más corrientes). Ahora se castiga que las letras salgan con frecuencias impropias del castellano, para evitar el falso «sesese»
+de la prueba 1. Medida: qué parte del texto obtenido se cubre con palabras del *Quijote* de 3 letras o más.
+
+**Antes de mirar** (controles hechos, carta sin mirar):
+
+| Variante | Control positivo: cobertura | Aciertos | Control negativo: cobertura |
+|:---|:---:|:---:|:---|
+| Letras | 0,71 | 99 % de los signos | 0,28 |
+| Sílabas | 0,60 | no se puede medir | 0,60 |
+
+- La variante «sílabas» **no sirve**: los signos barajados dan tanta cobertura como el castellano. Con parejas de letras, cualquier cosa parece castellano.
+  No se aplica a la carta.
+- Variante «letras», predicción: **si la carta es de una letra por signo, su cobertura será de 0,50 o más** (la mitad entre los dos controles) y la tabla tendrá
+  sentido. **Lo refuta:** una cobertura por debajo de 0,50.

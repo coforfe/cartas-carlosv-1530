@@ -1,0 +1,75 @@
+{
+ "prueba": 2,
+ "variante": "letras",
+ "modo": "negativo",
+ "semilla": 20300002,
+ "signos": 3224,
+ "puntos": [
+  -5.5103,
+  -5.5217,
+  -5.5291,
+  -5.5296,
+  -5.5404,
+  -5.5433,
+  -5.5462,
+  -5.5506,
+  -5.5593,
+  -5.6034
+ ],
+ "cobertura": 0.282,
+ "tabla": {
+  "a": [
+   "8",
+   "A",
+   "g",
+   "x"
+  ],
+  "c": [
+   "mp"
+  ],
+  "d": [
+   "M"
+  ],
+  "e": [
+   "0",
+   "D",
+   "H",
+   "N",
+   "O",
+   "p"
+  ],
+  "i": [
+   "#",
+   "W"
+  ],
+  "l": [
+   "e",
+   "q"
+  ],
+  "n": [
+   "7",
+   "m"
+  ],
+  "o": [
+   "+",
+   "F"
+  ],
+  "r": [
+   "I"
+  ],
+  "s": [
+   "&",
+   "3",
+   "E",
+   "R",
+   "Y"
+  ],
+  "t": [
+   "P"
+  ],
+  "u": [
+   "L"
+  ]
+ },
+ "muestra": "uae | esrslrrnlelaeiaul | naallaueeeeurteat | easeeaeserealasraeell | sesuaasaalaeeel | aeeuetsluars | sueearesueeaaesatl | uearresauoadlelueenlsullenuaeriseluseeunseaadsleiaaaalle | sesllauaeleeaeselsee | ausllasrrduaesaeeeueaeaselllaete | elolea | eanerileraaadesuaalaloeallaas | ieuelaaul | lrreeernuseteealsallsosreiseaaleslaueaeanuetaloiaurrrearu | euelcolneaelnllenaannlistlareas | arideuaussaaleneaeaasdstrsleslse | oasieraannrareeosaaueale | eeaellaiiaarloasclseaera | eueecesleaceendasilesusuoaldasraeslelrasaraeerurl | leraullaaauodedaeelatrsleeuaellaseasnor | aessernaeeususeusraaaoreanudsareelra | lrlesauanaea | isneensal | rnlseauaaetasnaraerruandrseeeeeaesaaleaseeiaaauaiorlaeleuiaonaeluaer | lnaiuaal | seausledalr | nadeaeaaeuiaeleeleertarleald | saraaaualllaeaeurisunu | ltnriaineu | eleaeereliruo | ansarselrteaseesarrenidltleaadeoelrsuunrnnelurareadeaaonseaaaleeenentoadoaaauelooanaaraaaeunstenuuateaielaa | aaaueaoseraarduoaesaorunarnaerioeesseeererolieeluulreaesllesieaaseolllselsaal | aeadsessurddieeausaadiradeeselataeeedaerellselduteeui | uaanauuenaalerladrneesadouaarsaaarareeseairuolnreoalaearuueoie | uereaaelanlresuianoe | eeeareeaseaeelaaeslreesasroaareunesasaes | dalan"
+}
