@@ -4,7 +4,8 @@ Biblioteca Nacional de España, Mss/991, ff. 457-461 (21 de abril, Dulcet; tambi
 
 ## Estado (2026-12-25)
 
-Imágenes descargadas y comprobadas (`datos/PROCEDENCIA.md`). Sin transcribir. No se ha intentado ninguna clave.
+Imágenes descargadas y comprobadas (`datos/PROCEDENCIA.md`). Las dos cartas están transcritas (v1, un lector): 5.628 signos en
+267 líneas; reglas en `analisis/protocolo_transcripcion.md`.
 
 ## Lecturas anteriores (buscadas el 2026-12-25)
 
