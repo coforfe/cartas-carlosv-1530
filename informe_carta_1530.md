@@ -64,3 +64,19 @@ de la prueba 1. Medida: qué parte del texto obtenido se cubre con palabras del 
   No se aplica a la carta.
 - Variante «letras», predicción: **si la carta es de una letra por signo, su cobertura será de 0,50 o más** (la mitad entre los dos controles) y la tabla tendrá
   sentido. **Lo refuta:** una cobertura por debajo de 0,50.
+
+**Resultado** (carta de abril, variante «letras»): cobertura **0.70**, por encima del 0,50 exigido. Sale castellano corrido. Primeros trozos, sin tocar:
+«…cofres con el dinero | los principes han de ser p… | estos en libertad | que se haga asi | secretario… | entregaren a las … guarde en los cofres juntamente con
+el dinero | a su cargo … | con las obligaciones que el dicho Aluar[o] de Lugo | el qual ha de ser obligado a recebir | … puesto en los cofres hasta la ribera del agua |
+en el batel para pasarlo a Fuente[rr]abia | descargado en la p[a]rte de Fuenterrabia | … la manera que se ha de hazer el ensa[y]e de la moneda | el gran maestre de Francia | los poderes…».
+- **Comprobado:** con esa tabla la carta de abril da castellano de 1530 que encaja con las frases en claro (dinero del rescate, cofres, Álvaro de Lugo, Fuenterrabía).
+- **Inferido:** la cifra es una sustitución de una letra por signo con varios signos para algunas letras. La prueba 1 falló por un falso óptimo de la búsqueda,
+  no porque el sistema fuera otro. `&` = q y `M`/`N` = u explican que `&` vaya siempre ante `M` o `N`.
+- **Límite:** la tabla sale de la misma carta en la que se mira. Solo contará cuando funcione en la carta de julio, que sigue sin abrir.
+
+## Prueba 3 · la tabla de abril en la carta de julio (reserva)
+
+Tabla sellada en `analisis/tabla_1530.py` (la de la prueba 2, sin retocar). Script `analisis/prueba_reserva.py`.
+
+**Antes de mirar:** se aplica la tabla tal cual a la carta de julio; los signos que no estén en la tabla se dejan como hueco. Control negativo: los mismos signos de julio
+barajados. **Predicción: cobertura de 0,50 o más en julio, y el control barajado por debajo de 0,35. Lo refuta:** julio por debajo de 0,50.

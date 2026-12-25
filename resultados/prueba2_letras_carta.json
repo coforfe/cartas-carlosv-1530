@@ -1,0 +1,89 @@
+{
+ "prueba": 2,
+ "variante": "letras",
+ "modo": "carta",
+ "semilla": 20300002,
+ "signos": 3224,
+ "puntos": [
+  -3.9774,
+  -3.9829,
+  -4.0015,
+  -4.0066,
+  -4.012,
+  -4.0324,
+  -4.0462,
+  -4.1112,
+  -4.6102,
+  -4.6381
+ ],
+ "cobertura": 0.698,
+ "tabla": {
+  "a": [
+   "D",
+   "e",
+   "p"
+  ],
+  "b": [
+   "+"
+  ],
+  "c": [
+   "8"
+  ],
+  "d": [
+   "3",
+   "E"
+  ],
+  "e": [
+   "H",
+   "x"
+  ],
+  "f": [
+   "g"
+  ],
+  "g": [
+   "7"
+  ],
+  "h": [
+   "W"
+  ],
+  "i": [
+   "P",
+   "m"
+  ],
+  "l": [
+   "mp",
+   "q"
+  ],
+  "m": [
+   "R"
+  ],
+  "n": [
+   "L"
+  ],
+  "o": [
+   "#",
+   "0"
+  ],
+  "p": [
+   "F"
+  ],
+  "q": [
+   "&"
+  ],
+  "r": [
+   "O",
+   "Y"
+  ],
+  "s": [
+   "I"
+  ],
+  "t": [
+   "A"
+  ],
+  "u": [
+   "M",
+   "N"
+  ]
+ },
+ "muestra": "seb | ndeecebirenbaaona | cofresconeldinero | losprincipeshandeserp | estosenlibertad | quesehagaasi | secretariodesbares | entregarenalasmetaiguardeenlocofresiuntamenteconeldinero | asucargoanoaluuestro | conlasobligacionesqueldichoaluar | delugo | elqualhadeserobligadoarecebir | desdeelpi | toquesemetiereafuerepuestoenloscofreshastalariberadelagua | enelbatelparapasarloafuenteabia | descargadoenlaprtedefuenterrabia | afuarodelugoconsolaselas | faltasealgunacosadeloper | deldicgodineroaioaasaescriturasseramenesterqueaaa | lagentealasotrascosasqueserannecesarias | pasarloenlabarcaadescargarloentierra | fuenterrabia | seguridad | enlodeladiferencuadelamaneraquesehadehaderelensaadelamonedalosmedios | ofrecido | concertarlo | losmaestroslopodreisuertomar | elgranmaestredefrancia | lospoderes | queosuaesedes | porogarelterminoensoquedentrodelterminodelaprogacionqueestahechanosequplaloasentadoheiistotodoloqanbosdedis | aohehabladoacaconelenbanadordelreidefranciasobreesealehedichoenefetoquebiensa | comoprcontinuarelamoradeudqueentrenosaelreidefranciaa | fueradelacapitulacionaquepueshadichoadidequtieneeldineropresto | alreidecunplirqueaod | seoporquetodosueanquenuestramistadadeudo | orlad"
+}
