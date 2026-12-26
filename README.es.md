@@ -8,7 +8,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 25 de diciembre de 2026, tras la prueba 3 y la lectura comentada.*
+*Última actualización: 26 de diciembre de 2026, tras la prueba 3 y la lectura comentada.*
 
 En 1530 Carlos V escribió desde Dulcet (21 de abril) y desde Augsburgo (8 de julio) dos cartas a Pedro Fernández de Velasco, condestable de Castilla; la primera va también a Luis de Praet. Tratan de la entrega de los hijos de Francisco I de Francia, rehenes en Castilla, a cambio de su rescate. Una parte va en castellano corriente y otra en cifra. Se conservan en la Biblioteca Nacional de España (Mss/991, ff. 457-461 y 548-549). Hemos buscado lecturas anteriores y no hemos encontrado ninguna, sin agotar la búsqueda; no se ha mirado en archivos.
 
@@ -21,7 +21,7 @@ Este es un estudio histórico y lingüístico de documentos de hace casi 500 añ
 ### Lo que sabemos
 
 - **De qué tratan.** Abril: cómo recibir, guardar y pasar en barca a Fuenterrabía el dinero del rescate; el ensaye de la moneda; las prórrogas; dónde esperan los príncipes; la gente de guerra en Bayona. Julio: si el canje se hace en el arenal de Fuenterrabía o en medio del río Bidasoa, y los avisos de tropas en la frontera.
-- **El sistema es sencillo:** cada signo vale una letra, y las letras más frecuentes tienen dos o tres signos. Hay además unos pocos signos nulos y, en julio, dos signos que parecen valer una palabra entera.
+- **El sistema es sencillo:** cada signo vale una letra (dos de ellos, las dobles «ll» y «rr»), y las letras más frecuentes tienen dos o tres signos. Hay además unos pocos signos nulos y, en julio, dos signos que parecen valer una palabra entera.
 - **La clave funciona en texto que no se usó para hacerla.** Sacada solo de la carta de abril y sellada antes de mirar la de julio, en julio cubre con palabras castellanas el 61 % del texto. Se pedía el 50 %; con los signos barajados, el 16 % (prueba 3).
 - **Las dos cartas usan los mismos signos.** De 44 signos distintos en julio, solo ocho, todos raros, no salen en abril.
 - **La lectura encaja con lo que la carta dice en claro:** Álvaro de Lugo, los cofres, la barca, Fuenterrabía, el duque y el delfín.
@@ -36,7 +36,7 @@ Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/cof
 
 ## Qué dicen las cartas, en español y en inglés
 
-Algunos pasajes de lo cifrado. Se conserva la ortografía de la cifra; la puntuación, los acentos y las mayúsculas son nuestros. «[ ]» es lo completado por el sentido; «(?)», lo dudoso. Lectura de un modelo de Claude, sin revisión experta. Texto completo, con lo que va en claro: [lectura en español](lectura_carta_1530.md) · [en inglés](lectura_carta_1530.en.md).
+Algunos pasajes de lo cifrado. La puntuación, los acentos, las mayúsculas y parte de la ortografía (h, b y v, n o m ante p y b) son nuestros. «[ ]» es lo completado por el sentido; «(?)», lo dudoso. Lectura de un modelo de Claude, sin revisión experta. Texto completo, con lo que va en claro: [lectura en español](lectura_carta_1530.md) · [en inglés](lectura_carta_1530.en.md).
 
 | Carta | Español | Inglés |
 |:---:|:---|:---|
@@ -53,9 +53,9 @@ Algunos pasajes de lo cifrado. Se conserva la ortografía de la cifra; la puntua
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
-**Qué sistema es.** Una **sustitución con homófonos**, manual, de las que usaba la cancillería de Carlos V: cada signo vale una letra, y las letras más corrientes (a, e, o, r, u…) tienen dos o tres signos para que no se repitan tanto. Hay también **nulos**, signos que no valen nada, y al menos dos signos que valen una **palabra entera**. No se marcan los espacios entre palabras.
+**Qué sistema es.** Una **sustitución con homófonos**, manual, de las que usaba la cancillería de Carlos V: cada signo vale una letra (dos signos, las dobles «ll» y «rr»), y las letras más corrientes (a, e, o, r, u…) tienen dos o tres signos para que no se repitan tanto. Hay también **nulos**, signos que no valen nada, y al menos dos signos que valen una **palabra entera**. No se marcan los espacios entre palabras.
 
-**Cuál es la clave.** Es una tabla de equivalencias, no una palabra secreta. No la hemos encontrado escrita: está **reconstruida** solo con la carta de abril, buscando la tabla que da castellano, y **comprobada** en la de julio (prueba 3). Abajo, la tabla de edición: la sellada más los signos raros y dos correcciones.
+**Cuál es la clave.** Es una tabla de equivalencias, no una palabra secreta. No la hemos encontrado escrita: está **reconstruida** solo con la carta de abril, buscando la tabla que da castellano, y **comprobada** en la de julio (prueba 3). Abajo, la tabla de edición: la sellada más los signos raros y tres correcciones.
 
 ![Dos líneas de la carta de julio y, debajo, en rojo, las letras que valen sus signos y la frase leída: y que el trueque se hiziese en el arenal de la parte de Fuenterrabía](docs/img/trueque_arenal.jpg)
 
@@ -74,14 +74,16 @@ Algunos pasajes de lo cifrado. Se conserva la ortografía de la cifra; la puntua
 | **g** | `7` 7 (77) |
 | **h** | `W` dos círculos bajo una raya (72) |
 | **i** | `m` m (250) · `P` p cruzada con o al pie (81) |
-| **l** | `q` 9 con gancho (255) · `mp` m y p enlazadas con o volada (17) |
+| **l** | `q` 9 con gancho (255) |
+| **ll** | `mp` m y p enlazadas con o volada (17) |
 | **m** | `R` p con lazo (71) |
 | **n** | `L` L con o volada (378) |
 | **ñ** | `S` 8 con «e» volada (2) |
 | **o** | `0` o con punto dentro (292) · `#` almohadilla (158) |
 | **p** | `F` arco con f cruzada (163) |
 | **q** | `&` 8 abierto por arriba (135) |
-| **r** | `O` dos círculos unidos por una raya (284) · `Y` y con palitos y o volada (87) · `Q` círculo con punto y doble cruz debajo (10) |
+| **r** | `O` dos círculos unidos por una raya (284) · `Y` y con palitos y o volada (87) |
+| **rr** | `Q` círculo con punto y doble cruz debajo (10) |
 | **s** | `I` I con barra cruzada (416) · `G` g con cruz encima y puntos (6) · `J` signo raro (5) |
 | **t** | `A` A con o volada (195) |
 | **u** | `M` m con o volada (165) · `N` n con o volada (148) |
@@ -93,15 +95,33 @@ Algunos pasajes de lo cifrado. Se conserva la ortografía de la cifra; la puntua
 
 **3. Palabras y números.** `ben` la sílaba «ben» escrita (2) = *el rey de Francia* (conjetura por el sentido) · `en` la sílaba «en» escrita (2) = *la emperatriz* (conjetura por el sentido) · `27` el número 27 (1) = 27, en «señaló para 27 de junio» · `GT` número sin leer (1) = una fecha, sin leer.
 
-**4. Notas.** `D` = y y `E` = z son correcciones de edición: en la tabla sellada valían a y d. La «c» se escribe con `8` en abril y casi siempre con `u` en julio. En la ortografía de la época u y v, i y j, y la x y la j se confunden.
+**4. Notas.** `D` = y, `E` = z y `mp` = ll son correcciones de edición: en la tabla sellada valían a, d y l. `mp` = ll y `Q` = rr encajan en todas sus apariciones (17 y 10). La «c» se escribe con `8` en abril y casi siempre con `u` en julio. En la ortografía de la época u y v, i y j, y la x y la j se confunden.
 
-**Cuánta seguridad hay.** De los 5.628 signos de las dos cartas, 5.319 (95 %) tienen el valor de la tabla sellada que pasó la prueba; 120 (2 %) son las dos correcciones; 80 (1 %) son signos raros con valor probable; 7 (menos del 1 %) son conjeturas o números; y 102 (2 %) son nulos. Además hay 40 sitios donde un signo queda tapado por el margen o no se lee. Eso mide la clave, no los errores al mirar cada signo.
+**Cuánta seguridad hay.** De los 5.628 signos de las dos cartas, 5.302 (94 %) tienen el valor de la tabla sellada que pasó la prueba; 137 (2 %) son las tres correcciones; 80 (1 %) son signos raros con valor probable; 7 (menos del 1 %) son conjeturas o números; y 102 (2 %) son nulos. Además hay 40 sitios donde un signo queda tapado por el margen o no se lee. Eso mide la clave, no los errores al mirar cada signo.
 
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Lectura revisada: dos signos dobles y dos frases corregidas · 26 de diciembre de 2026
+
+![Dos líneas de la carta de julio, en cifra, con su lectura debajo en rojo: de lo que toca a la fortificación desa villa y San Sebastián](docs/img/desa_villa.jpg)
+
+*Folio 549v, líneas 13 y 14. La primera línea acaba junto al margen; la segunda empieza por «uilla». Foto: Biblioteca Nacional de España, Mss/991, CC BY 4.0; recortada y con la lectura añadida.*
+
+**En una frase:** hemos cotejado la lectura, letra a letra, con lo que da la clave, y hemos corregido lo que no coincidía.
+
+- **Dos signos valen letras dobles:** `mp` es «ll» y `Q` es «rr». Encajan en todas sus apariciones (17 y 10).
+- **Un nombre que faltaba:** donde poníamos «[…]uila», la carta de julio dice «des[a] villa y San Sebastián». Será Fuenterrabía (inferido): la carta de abril habla en claro de fortificar las dos.
+- **Una frase en claro que nos habíamos saltado** en abril: «y todo lo demás es fácil al rey de cumplir».
+- **Dos errores de la primera lectura:** no es «Prometió que todavía os escribiría», sino «pero que todavía os escribiría», y quien escribiría es el Emperador; no es «ni venga acá», sino «ni venga ahí».
+- **Arreglos que no estaban marcados:** ahora va entre corchetes toda letra que ponemos nosotros, y la lectura dice qué ortografía hemos normalizado.
+
+La tabla sellada y las pruebas no cambian.
 
 ---
 
@@ -157,7 +177,7 @@ Algunos pasajes de lo cifrado. Se conserva la ortografía de la cifra; la puntua
 | [`resultados/transcripcion_v1_julio.txt`](resultados/transcripcion_v1_julio.txt) | Los signos de la carta de julio, línea a línea |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Cómo se escribió cada signo |
 | [`analisis/tabla_1530.py`](analisis/tabla_1530.py) | La tabla sellada con que se hizo la prueba 3 |
-| [`analisis/edicion_1530.py`](analisis/edicion_1530.py) | La tabla de edición, con los cambios posteriores |
+| [`analisis/edicion_1530_v3.py`](analisis/edicion_1530_v3.py) | La tabla de edición, con los cambios posteriores ([v2](analisis/edicion_1530.py), la de la primera lectura) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de las fotos: URL, fecha, licencia y SHA-256 |
 
 ## Cómo reproducirlo
@@ -168,7 +188,7 @@ Hace falta Python 3.11 con NumPy; para las figuras, también Pillow. Las fotos n
 python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/prueba_letras_silabas.py . pg2000.txt letras carta
 python3 -I analisis/prueba_reserva.py . pg2000.txt
-python3 -I analisis/edicion_1530.py . julio
+python3 -I analisis/edicion_1530_v3.py . julio
 ```
 
 La primera orden compara huellas; la segunda repite la búsqueda de la clave en abril (unos dos minutos); la tercera repite la prueba 3; la cuarta da la carta de julio letra a letra. La transcripción la hizo un modelo mirando las imágenes, así que no se repite con un script.

@@ -8,7 +8,7 @@
 
 ## Executive summary
 
-*Last updated: 25 December 2026, after test 3 and the commented reading.*
+*Last updated: 26 December 2026, after test 3 and the commented reading.*
 
 In 1530 Charles V wrote two letters, from Dulcet (21 April) and from Augsburg (8 July), to Pedro Fernández de Velasco, Constable of Castile; the first is also addressed to Louis de Praet. They deal with the handover of the sons of Francis I of France, hostages in Castile, in exchange for their ransom. Part is in plain Spanish and part in cipher. They are kept in the Biblioteca Nacional de España (Mss/991, ff. 457-461 and 548-549). We have looked for earlier readings and found none, without exhausting the search; archives have not been consulted.
 
@@ -21,7 +21,7 @@ This is a historical and linguistic study of documents almost 500 years old. "Ci
 ### What we know
 
 - **What they are about.** April: how to receive, keep and ferry the ransom money to Fuenterrabía; the assay of the coin; the extensions of the deadline; where the princes wait; the troops at Bayonne. July: whether the exchange is made on the sandbank at Fuenterrabía or in the middle of the Bidasoa river, and warnings of troops on the border.
-- **The system is simple:** each sign stands for one letter, and the most frequent letters have two or three signs. There are also a few null signs and, in July, two signs that seem to stand for a whole word.
+- **The system is simple:** each sign stands for one letter (two of them, for the doubles «ll» and «rr»), and the most frequent letters have two or three signs. There are also a few null signs and, in July, two signs that seem to stand for a whole word.
 - **The key works on text not used to build it.** Taken from the April letter alone and sealed before looking at the July letter, it covers 61% of the July text with Spanish words. 50% was required; with the signs shuffled, 16% (test 3).
 - **Both letters use the same signs.** Of 44 different signs in July, only eight, all rare, do not occur in April.
 - **The reading fits what the letter says in clear:** Álvaro de Lugo, the chests, the boat, Fuenterrabía, the Duke and the Dauphin.
@@ -36,7 +36,7 @@ A sister project of the London letters of [1687](https://github.com/coforfe/cart
 
 ## What the letters say, in Spanish and English
 
-Some of the ciphered passages. The spelling of the cipher is kept; punctuation, accents and capitals are ours. "[ ]" is supplied from the sense; "(?)" is doubtful. Reading by a Claude model, not reviewed by an expert. Full text, with the parts in clear: [reading in Spanish](lectura_carta_1530.md) · [in English](lectura_carta_1530.en.md).
+Some of the ciphered passages. Punctuation, accents, capitals and part of the spelling (h, b and v, n or m before p and b) are ours. "[ ]" is supplied from the sense; "(?)" is doubtful. Reading by a Claude model, not reviewed by an expert. Full text, with the parts in clear: [reading in Spanish](lectura_carta_1530.md) · [in English](lectura_carta_1530.en.md).
 
 | Letter | Spanish | English |
 |:---:|:---|:---|
@@ -53,9 +53,9 @@ Some of the ciphered passages. The spelling of the cipher is kept; punctuation, 
 <!-- clave -->
 ## The key and the cipher system
 
-**What system it is.** A **homophonic substitution**, done by hand, of the kind used by Charles V's chancery: each sign stands for one letter, and the commonest letters (a, e, o, r, u…) have two or three signs so that they repeat less. There are also **nulls**, signs that mean nothing, and at least two signs that stand for a **whole word**. Spaces between words are not marked.
+**What system it is.** A **homophonic substitution**, done by hand, of the kind used by Charles V's chancery: each sign stands for one letter (two signs, for the doubles «ll» and «rr»), and the commonest letters (a, e, o, r, u…) have two or three signs so that they repeat less. There are also **nulls**, signs that mean nothing, and at least two signs that stand for a **whole word**. Spaces between words are not marked.
 
-**What the key is.** It is a table of equivalences, not a secret word. We have not found it written down: it was **reconstructed** from the April letter alone, by searching for the table that gives Spanish, and **tested** on the July letter (test 3). Below is the edition table: the sealed one plus the rare signs and two corrections.
+**What the key is.** It is a table of equivalences, not a secret word. We have not found it written down: it was **reconstructed** from the April letter alone, by searching for the table that gives Spanish, and **tested** on the July letter (test 3). Below is the edition table: the sealed one plus the rare signs and three corrections.
 
 ![Two lines of the July letter and, below in red, the letters their signs stand for and the sentence read: and that the exchange be made on the sandbank on the Fuenterrabía side](docs/img/trueque_arenal.jpg)
 
@@ -74,14 +74,16 @@ Some of the ciphered passages. The spelling of the cipher is kept; punctuation, 
 | **g** | `7` 7 (77) |
 | **h** | `W` two circles under a bar (72) |
 | **i** | `m` m (250) · `P` crossed p with o at the foot (81) |
-| **l** | `q` 9 with a hook (255) · `mp` linked m and p with raised o (17) |
+| **l** | `q` 9 with a hook (255) |
+| **ll** | `mp` linked m and p with raised o (17) |
 | **m** | `R` looped p (71) |
 | **n** | `L` L with raised o (378) |
 | **ñ** | `S` 8 with raised «e» (2) |
 | **o** | `0` o with a dot inside (292) · `#` hash sign (158) |
 | **p** | `F` arch with crossed f (163) |
 | **q** | `&` 8 open at the top (135) |
-| **r** | `O` two circles joined by a bar (284) · `Y` y with strokes and raised o (87) · `Q` dotted circle with a double cross below (10) |
+| **r** | `O` two circles joined by a bar (284) · `Y` y with strokes and raised o (87) |
+| **rr** | `Q` dotted circle with a double cross below (10) |
 | **s** | `I` I with a crossing bar (416) · `G` g with a cross above and dots (6) · `J` rare sign (5) |
 | **t** | `A` A with raised o (195) |
 | **u** | `M` m with raised o (165) · `N` n with raised o (148) |
@@ -93,15 +95,33 @@ Some of the ciphered passages. The spelling of the cipher is kept; punctuation, 
 
 **3. Words and numbers.** `ben` the syllable «ben» written out (2) = *the King of France* (guess from the sense) · `en` the syllable «en» written out (2) = *the Empress* (guess from the sense) · `27` the number 27 (1) = 27, in «set for 27 June» · `GT` unread number (1) = a date, unread.
 
-**4. Notes.** `D` = y and `E` = z are edition corrections: in the sealed table they were a and d. The letter «c» is written `8` in April and almost always `u` in July. In the spelling of the period u and v, i and j, and x and j are interchangeable.
+**4. Notes.** `D` = y, `E` = z and `mp` = ll are edition corrections: in the sealed table they were a, d and l. `mp` = ll and `Q` = rr fit at every occurrence (17 and 10). The letter «c» is written `8` in April and almost always `u` in July. In the spelling of the period u and v, i and j, and x and j are interchangeable.
 
-**How certain it is.** Of the 5,628 signs in both letters, 5,319 (95%) have the value of the sealed table that passed the test; 120 (2%) are the two corrections; 80 (1%) are rare signs with a probable value; 7 (under 1%) are guesses or numbers; and 102 (2%) are nulls. There are also 40 places where a sign is hidden by the margin or illegible. This measures the key, not the errors in reading each sign.
+**How certain it is.** Of the 5,628 signs in both letters, 5,302 (94%) have the value of the sealed table that passed the test; 137 (2%) are the three corrections; 80 (1%) are rare signs with a probable value; 7 (under 1%) are guesses or numbers; and 102 (2%) are nulls. There are also 40 places where a sign is hidden by the margin or illegible. This measures the key, not the errors in reading each sign.
 
 <!-- /clave -->
 
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below, as written.*
+
+---
+
+### Reading revised: two double letters and two sentences corrected · 26 December 2026
+
+![Two lines of the July letter, in cipher, with their reading below in red: as for the fortification of that town and San Sebastián](docs/img/desa_villa.jpg)
+
+*Folio 549v, lines 13 and 14. The first line ends at the margin; the second begins with «uilla». Photo: Biblioteca Nacional de España, Mss/991, CC BY 4.0; cropped, reading added.*
+
+**In one sentence:** we compared the reading, letter by letter, with what the key gives, and corrected what did not match.
+
+- **Two signs stand for double letters:** `mp` is «ll» and `Q` is «rr». They fit at every occurrence (17 and 10).
+- **A missing name:** where we had «[…]uila», the July letter says «des[a] villa y San Sebastián», "that town and San Sebastián". It is probably Fuenterrabía (inferred): the April letter speaks in clear of fortifying both.
+- **A sentence in clear that we had skipped** in April: «and all the rest is easy for the King to fulfil».
+- **Two errors in the first reading:** not «He promised that he would still write to you» but «but that I would still write to you», and it is the Emperor who would write; not «nor come here» but «nor come there».
+- **Changes that were not marked:** every letter we supply is now in brackets, and the reading says which spelling we have normalised.
+
+The sealed table and the tests do not change.
 
 ---
 
@@ -157,7 +177,7 @@ Some of the ciphered passages. The spelling of the cipher is kept; punctuation, 
 | [`resultados/transcripcion_v1_julio.txt`](resultados/transcripcion_v1_julio.txt) | The signs of the July letter, line by line |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | How each sign was written (Spanish) |
 | [`analisis/tabla_1530.py`](analisis/tabla_1530.py) | The sealed table used in test 3 |
-| [`analisis/edicion_1530.py`](analisis/edicion_1530.py) | The edition table, with the later changes |
+| [`analisis/edicion_1530_v3.py`](analisis/edicion_1530_v3.py) | The edition table, with the later changes ([v2](analisis/edicion_1530.py), used for the first reading) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origin of the photos: URL, date, licence and SHA-256 |
 
 ## How to reproduce
@@ -168,7 +188,7 @@ You need Python 3.11 with NumPy; for the figures, also Pillow. The photos are no
 python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/prueba_letras_silabas.py . pg2000.txt letras carta
 python3 -I analisis/prueba_reserva.py . pg2000.txt
-python3 -I analisis/edicion_1530.py . julio
+python3 -I analisis/edicion_1530_v3.py . julio
 ```
 
 The first command checks fingerprints; the second repeats the key search on April (about two minutes); the third repeats test 3; the fourth prints the July letter letter by letter. The transcription was made by a model looking at the images, so it is not repeated by a script.

@@ -1,7 +1,7 @@
 # Charles V to the Constable of Castile, 21 April and 8 July 1530: reading
 
 Biblioteca Nacional de España, Mss/991, ff. 457v-460v (letter from Dulcet, 21 April, also addressed to Louis de Praet) and ff. 548r-549v (letter from Augsburg, 8 July).
-Reading of 2026-12-25 with the edition table v2 (`analisis/edicion_1530.py`). It still needs review by an expert. We have not found any earlier reading.
+Reading of 2026-12-25, revised on 2026-12-26 against the literal output of the key (edition table v3, `analisis/edicion_1530_v3.py`). It still needs review by an expert. We have not found any earlier reading.
 
 - This is an English translation of the Spanish reading in `lectura_carta_1530.md`. **Bold: the passages written in cipher**, now read. Plain type: the sentences the
   letter gives in clear.
@@ -11,7 +11,7 @@ Reading of 2026-12-25 with the edition table v2 (`analisis/edicion_1530.py`). It
 
 ## Letter of 21 April 1530 (Dulcet)
 
-The jewels and pledges, and the deeds of indemnity and others that are to be handed over to us on behalf of the King of France, **are to be received at Bayonne** (?) and
+The jewels and pledges, and the deeds of indemnity and others that are to be handed over to us on behalf of the King of France, **[are] (?) to be received at Bayonne** and
 placed in the **chests with the money**. And you think it would be well done so, because at the moment when **the princes are to be set free** they could not be examined
 and seen as they should be for you to be satisfied with them. For the same reason it seems good to me **that it be done so**: that, once they have first been seen,
 checked and examined by you, Monsieur de Praet, and **Secretary Des Bares**, or by one of you, Álvaro de Lugo should receive those that are **handed to him, and put and
@@ -23,7 +23,7 @@ you are to be, and I shall hold you, discharged **by the bonds that the said Ál
 dispatch, **by which he shall be bound to receive**, weigh, check and keep the said money, and account for it and for the jewels and deeds he receives in that way, **from
 the moment it is put and placed in the chests down to the water's edge**, where it is to be loaded **onto the boat to take it across to Fuenterrabía**. And once it has been
 put in it, and from then on, so that when you take it over, having **unloaded it on the Fuenterrabía side**, the said bonds of **Álvaro de Lugo, by them alone** you will
-be discharged of everything in this matter, and it will no longer be your responsibility, even if afterwards **anything of it should be missing**. But since in keeping
+be discharged of everything in this matter, and it will no longer be your responsibility, even if afterwards **anything of it should be missing; but** since in keeping
 and guarding **the said money, jewels and deeds great care will be needed**, and vigilance, you will see that the said Álvaro de Lugo is given **the men and other things
 that will be necessary**; and that when **it is carried across in the boat and unloaded on land**, on the side of **Fuenterrabía**, and put in **safety**, every good
 provision and care is taken, as we trust your prudence to do.
@@ -40,9 +40,9 @@ very well considered, as is to be expected of your prudence and good judgement i
 
 **I have spoken here with the ambassador of the King of France about this, and told him in effect that he well knows how, to continue the love and kinship there is between
 us and the King of France,** I have agreed to grant and do certain things that were asked of me on his behalf **outside the treaty; and that, since he has said and says
-that he has the money ready, [it is for] the King to fulfil** (?) **what I desire, so that everyone may see that our friendship and kinship** continue, and no cause
-appears, **because of the delay in fulfilment, for other things to be talked of**: let **what was agreed** be carried out as soon as possible. **He promised that he would
-still write to you that**, [if] any **extension** were needed, **you should grant [it]**, bearing in mind that **fulfilment** should be prompt.
+that he has the money ready**, and all the rest is easy **for the King to fulfil, which I desire, so that everyone may see that our friendship and kinship** continue, and no cause
+appears, **because of the delay in fulfilment, for other things to be talked of**: let **what was agreed** be carried out as soon as possible, **but that I would still
+write to you that**, [if] any **extension** were needed, **you should grant [it]**, bearing in mind that **fulfilment** should be prompt.
 
 And because it is my will that in this negotiation everything possible be done on our side, **so that there may be no cause for anyone to say that we failed in anything,
 and, given the state of our affairs, it suits our service not to give occasion for a break in this**, having considered and discussed it very carefully, **it has seemed
@@ -117,14 +117,14 @@ France*] and his commissioners fulfil what is theirs, as has been said, there is
 I am sure it will be as it should, **and I shall hold you discharged.**
 
 **I thank you very much for the warning you give me of what you understand about men of war being raised on those frontiers of France, and for your care to warn and
-prepare what is needed. And it was very well done to let [*the Empress*] know**, so that she may order what is necessary, and also **the Count of Alcaudete, so that he is
-on the alert and does not leave Pamplona nor come here, because of the want his person could cause there if anything new should happen… He has written to me the same as
+prepare what is needed. And it was very well done to let [*the Empress*] know**, **so that** she may order what is necessary, and also **the Count of Alcaudete, so that he is
+on the alert and does not leave Pamplona nor come to where you are, because of the want his person could cause there if anything new should happen. He has written to me the same as
 you about the warnings he has, and that he wrote to [*the Empress*] to let her know, and what he thought should be provided. I am sure that, the matter being of the
 quality it is,** care will be taken there of what is fitting, and I know well that you do not lack it. And so I ask you very much **to watch and keep very good warning and
 intelligence to know and understand what they are doing in France and what end they have in view, and to provide and do what is needed as far as possible, as we trust
 you to do.**
 
-**As for the fortification of […]uila (?) and San Sebastián**, we shall take care and order it to be provided. You say it very well, and we thank you very much.
+**As for the fortification of that town (?) and San Sebastián**, we shall take care and order it to be provided. You say it very well, and we thank you very much.
 
 It continues in clear: the Emperor assures him of his will to reward him. «From Augsburg, 8 July 1530». Signed «Yo el Rey», countersigned by Cobos.
 
@@ -142,6 +142,13 @@ It continues in clear: the Emperor assures him of his will to reward him. «From
   is a guess from the sense, not from a table of the period.
 - **The four assumed nulls** (`4`, `Lt`, `p=`, `B`) almost always stand at the start or end of a cipher passage. Removing them leaves the text without gaps, which
   supports that they mean nothing (inferred).
-- **«are to be received at Bayonne»**: one sign transcribed as `+` (b) and another illegible; supplied from the sense.
-- **«the King to fulfil»**: the word order is odd; a sign may be missing. Doubtful.
-- **«[…]uila (?) and San Sebastián»**: the first sign of the name is one that elsewhere stands for «s»; the place has not been identified.
+- **«[are] (?) to be received»**: after «se» there is a sign cut by the margin, transcribed as `+` (b); supplied from the sense. «Bayonne» is read in full.
+- **Corrected on 2026-12-26.** The first version left out a sentence in clear, «and all the rest is easy», which is why «the King to fulfil» looked odd. Where it had «He promised that he
+  would still write to you», the signs give «pro que», «p[e]ro que», «but that»: it is the Emperor who would write. And where it had «nor come here», the signs give «ay», «there»: where the
+  Constable is.
+- **«that town (?) and San Sebastián»**: the signs give «des», the margin, and «uilla». It would be «desa villa», «that town of yours». **Inferred:** Fuenterrabía, because the April letter
+  speaks in clear of «fortifying San Sebastián and Fuenterrabía» (f. 460v).
+- **«Dauphin»**: the cipher spells it «doulfin» (f. 460r).
+- **Unexplained signs:** one at the end of «libertad» (f. 457v), an extra «n» in «sospecha de rotura» (f. 459r), an extra «s» in «cosa de tanta importancia» (f. 460v), one before «me lo
+  escrevistes» (f. 548r) and one by the margin before «concluido» (f. 548v).
+- **«Deeds of indemnity»** is in clear, and the original says «yndignidad».

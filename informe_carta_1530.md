@@ -114,6 +114,18 @@ Cambios de edición sobre la tabla sellada, cada uno con su motivo en el script:
   canal del Bidasoa) y de los avisos de gente de guerra en la frontera.
 - Publicado en GitHub el 2026-12-25 (https://github.com/coforfe/cartas-carlosv-1530). Falta la revisión por una persona experta.
 
+## Lectura revisada (2026-12-26)
+
+Al preparar los avisos se cotejó la lectura con la salida literal de la clave, letra a letra, y los sitios dudosos se miraron en las fotos. Tabla nueva en `analisis/edicion_1530_v3.py`;
+salida en `resultados/edicion_v3_abril.txt` y `resultados/edicion_v3_julio.txt`. La v2, la tabla sellada y las pruebas quedan como estaban.
+
+- **Comprobado:** `mp` = ll (17 de 17: «ellas», «dello», «allí», «llegado», «aquella», «villa») y `Q` = rr (10 de 10: «rrecebir», «Fuenterrabía», «correo», «guerra»). La tabla sellada
+  solo admitía una letra por signo.
+- **Corregido:** faltaba en abril la frase en claro «y todo lo demás es fácil» (ff. 458v, l. 19-20); «p[e]ro que toda[v]ía os escriviría», no «Pro[me]tió»; «ni venga aí», no «acá»; «haziéndogelo»; «y vos y musior de Prat».
+- **Inferido:** «des[a] villa y San Sebastián» (f. 549v): la villa sería Fuenterrabía, porque el f. 460v dice en claro «fortificar a Sant Sebastian y Fuente Rabía».
+- La primera lectura normalizaba la ortografía sin decirlo y completaba letras sin marcarlas. Ahora se declara y se marca.
+- **Límite:** lo ha revisado el mismo lector, que ya conocía la lectura.
+
 ## Página de GitHub (2026-12-25)
 
 Publicada el 2026-12-25: README en inglés y en español, tres figuras recortadas de las fotos de la BNE, la clave generada desde la tabla de edición y las licencias

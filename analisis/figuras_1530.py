@@ -24,4 +24,7 @@ con_lectura(527, (1225, 983, 2330, 1085), ["…ayqueeltruequesehiziesee", "nelar
 # 460r, líneas 15-19: el dinero en dos veces, primero el duque y después el delfín
 con_lectura(438, (1240, 805, 2280, 1020), ["«… que el dinero se entregase y rrecibiese en dos vezes, y así",
              "tanbien los príncipes: primero el duque y después el doulfín» · lo mismo me…"], "duque_y_delfin.jpg")
+# 549v, líneas 13-14: «desa villa y San Sebastián»
+con_lectura(529, (190, 618, 1210, 722), ["deloquetocaalafortificaciondes[a]", "uillaysansebastian · ternemos cuydad[o]",
+             "«De lo que toca a la fortificación desa villa y San Sebastián», tendremos cuidado…"], "desa_villa.jpg")
 print(sorted(p.name for p in O.iterdir()))
