@@ -6,7 +6,7 @@
 
 > **Status: the key has been found and tested, and both letters can be read through.** The key was taken from the April letter alone and tested on the July letter, which had been set aside unread. A few signs remain doubtful and one date is unread. It still needs review by an expert. [The reading is here](lectura_carta_1530.en.md).
 
-**Jump to:** [What they say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Next](#next-steps) · [Limits](#limits) · [How to reproduce](#how-to-reproduce)
+**Jump to:** [Context and people](#historical-context-and-people) · [What they say](#what-the-letters-say-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) · [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Next](#next-steps) · [Limits](#limits) · [How to reproduce](#how-to-reproduce)
 
 ## Executive summary
 
@@ -35,6 +35,45 @@ This is a historical and linguistic study of documents almost 500 years old. "Ci
 - **How often the transcription is wrong.** It was made and checked by the same reader, a Claude model.
 
 A sister project of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624), the [Paris letter of 1575](https://github.com/coforfe/carta-paris-1575), the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte).
+
+<!-- contexto -->
+## Historical context and people
+
+**Why it was written.** Francis I of France was captured at the battle of Pavia in 1525. To return to his kingdom he left his two eldest sons in Castile as hostages. The Peace of Cambrai, in 1529, set the ransom at two million écus.
+
+**What was worrying them.** That France should pay in full and in good coin, that nobody should attempt a surprise attack during the exchange, and that a delay should not break the peace. The Emperor even discusses whether to make the exchange on the sandbank at Fuenterrabía or in the middle of the river. It took place on 1 July; the second letter, of 8 July, was written without knowing it.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Portrait of Charles V"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor">Charles V</a></b><br>writer</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg"><img src="docs/img/retratos/1530_delfin_francisco.jpg" width="110" alt="Portrait of Francis, the Dauphin"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Francis_III_of_Brittany">Francis, the Dauphin</a></b><br>hostage</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_(altered).jpg"><img src="docs/img/retratos/1530_enrique_ii.jpg" width="110" alt="Portrait of Henry, the future Henry II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Henry_II_of_France">Henry, the future Henry II</a></b><br>hostage; here, already king</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg"><img src="docs/img/retratos/1530_leonor_de_austria.jpg" width="110" alt="Portrait of Eleanor of Austria"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Eleanor_of_Austria">Eleanor of Austria</a></b><br>Queen of France</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg"><img src="docs/img/retratos/1530_anne_de_montmorency.jpg" width="110" alt="Portrait of Anne de Montmorency"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Anne_de_Montmorency,_1st_Duke_of_Montmorency">Anne de Montmorency</a></b><br>Grand Master of France</sub></td>
+</tr>
+</table>
+
+- *Writer:* **[Charles V](https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor)**, Emperor and King of Spain, travelling through Italy and Germany.
+- *Recipient:* **[Pedro Fernández de Velasco](https://en.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco,_3rd_Duke_of_Fr%C3%ADas)**, Constable of Castile, charged with guarding and handing over the princes. The first letter is also addressed to **[Louis de Praet](https://en.wikipedia.org/wiki/Louis_of_Praet)**, the Emperor's Flemish counsellor.
+- *Mentioned:* the princes **[Francis](https://en.wikipedia.org/wiki/Francis_III_of_Brittany)**, the Dauphin, and **[Henry](https://en.wikipedia.org/wiki/Henry_II_of_France)**, the future Henry II; **[Eleanor of Austria](https://en.wikipedia.org/wiki/Eleanor_of_Austria)**, the Emperor's sister and new Queen of France; **[Anne de Montmorency](https://en.wikipedia.org/wiki/Anne_de_Montmorency,_1st_Duke_of_Montmorency)**, Grand Master of France; **Álvaro de Lugo**, who receives the money; and the **[Count of Alcaudete](https://en.wikipedia.org/wiki/Mart%C3%ADn_Alonso_Fern%C3%A1ndez_de_C%C3%B3rdoba_Montemayor_y_Velasco)**, who watches the border from Pamplona.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Charles V:** attributed to Titian, 1548. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+- **Francis, the Dauphin:** manner of Corneille de Lyon, 16th century. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg)
+- **Henry, the future Henry II:** workshop of François Clouet, 1559. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_%28altered%29.jpg)
+- **Eleanor of Austria:** Joos van Cleve, about 1530. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg)
+- **Anne de Montmorency:** Corneille de Lyon, about 1533-1536. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What the letters say, in Spanish and English
 
@@ -208,3 +247,4 @@ The analyses were written and run with the help of Claude (Anthropic) as a progr
 - **Code** (`analisis/`): [MIT](LICENSE).
 - **Reports, texts, figures and results:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Photographs:** Biblioteca Nacional de España, CC BY 4.0.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).

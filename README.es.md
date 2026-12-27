@@ -6,7 +6,7 @@
 
 > **Estado: la clave está encontrada y comprobada, y las dos cartas se leen de corrido.** La clave se sacó solo de la carta de abril y se comprobó en la de julio, que se había guardado aparte sin mirar. Quedan algunos signos dudosos y una fecha sin leer. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_carta_1530.md).
 
-**Ir a:** [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dicen](#qué-dicen-las-cartas-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
@@ -35,6 +35,45 @@ Este es un estudio histórico y lingüístico de documentos de hace casi 500 añ
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
 Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), la de [París de 1575](https://github.com/coforfe/carta-paris-1575), las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y el [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte).
+
+<!-- contexto -->
+## Contexto histórico y personajes
+
+**Por qué se escribió.** Francisco I de Francia cayó preso en la batalla de Pavía, en 1525. Para volver a su reino dejó en Castilla, como rehenes, a sus dos hijos mayores. La paz de Cambrai, en 1529, fijó el rescate en dos millones de escudos.
+
+**Qué preocupaba.** Que Francia pagara todo y en buena moneda, que nadie diera un golpe de mano durante el canje y que un retraso no rompiera la paz. El Emperador llega a discutir si el cambio se hace en el arenal de Fuenterrabía o en medio del río. Se hizo el 1 de julio, y la segunda carta, del día 8, se escribió sin saberlo.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg"><img src="docs/img/retratos/1530_carlos_v.jpg" width="110" alt="Retrato de Carlos V"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a">Carlos V</a></b><br>escribe</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg"><img src="docs/img/retratos/1530_delfin_francisco.jpg" width="110" alt="Retrato de Francisco, el delfín"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Francisco_III_de_Breta%C3%B1a">Francisco, el delfín</a></b><br>rehén</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_(altered).jpg"><img src="docs/img/retratos/1530_enrique_ii.jpg" width="110" alt="Retrato de Enrique, futuro Enrique II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Enrique_II_de_Francia">Enrique, futuro Enrique II</a></b><br>rehén; aquí, ya rey</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg"><img src="docs/img/retratos/1530_leonor_de_austria.jpg" width="110" alt="Retrato de Leonor de Austria"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Leonor_de_Austria">Leonor de Austria</a></b><br>reina de Francia</sub></td>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg"><img src="docs/img/retratos/1530_anne_de_montmorency.jpg" width="110" alt="Retrato de Anne de Montmorency"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Anne_de_Montmorency">Anne de Montmorency</a></b><br>gran maestre de Francia</sub></td>
+</tr>
+</table>
+
+- *Escribe:* **[Carlos V](https://es.wikipedia.org/wiki/Carlos_I_de_Espa%C3%B1a)**, emperador y rey de España, de viaje por Italia y Alemania.
+- *Recibe:* **[Pedro Fernández de Velasco](https://es.wikipedia.org/wiki/Pedro_Fern%C3%A1ndez_de_Velasco_y_Tovar)**, condestable de Castilla, encargado de guardar y entregar a los príncipes. La primera carta va también a **[Luis de Praet](https://es.wikipedia.org/wiki/Luis_de_Praet)**, consejero flamenco del Emperador.
+- *Se menciona a:* los príncipes **[Francisco](https://es.wikipedia.org/wiki/Francisco_III_de_Breta%C3%B1a)**, el delfín, y **[Enrique](https://es.wikipedia.org/wiki/Enrique_II_de_Francia)**, futuro Enrique II; **[Leonor de Austria](https://es.wikipedia.org/wiki/Leonor_de_Austria)**, hermana del Emperador y nueva reina de Francia; **[Anne de Montmorency](https://es.wikipedia.org/wiki/Anne_de_Montmorency)**, gran maestre de Francia; **Álvaro de Lugo**, que recibe el dinero; y el **[conde de Alcaudete](https://es.wikipedia.org/wiki/Mart%C3%ADn_Alonso_Fern%C3%A1ndez_de_C%C3%B3rdoba_Montemayor_y_Velasco)**, que vigila la frontera desde Pamplona.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Carlos V:** atribuido a Tiziano, 1548. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_%281500%E2%80%931558%29,_formerly_attributed_to_Titian_%28Alte_Pinakothek,_Munich%29.jpg)
+- **Francisco, el delfín:** a la manera de Corneille de Lyon, siglo XVI. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_III_de_Bretagne_-_Dauphin_de_France.jpg)
+- **Enrique, futuro Enrique II:** taller de François Clouet, 1559. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Henry_II_of_France-Fran%C3%A7ois_Clouet_%28altered%29.jpg)
+- **Leonor de Austria:** Joos van Cleve, hacia 1530. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Joos_van_Cleve_003.jpg)
+- **Anne de Montmorency:** Corneille de Lyon, hacia 1533-1536. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Corneille_de_Lyon_-_Portrait_of_Anne_de_Montmorency.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dicen las cartas, en español y en inglés
 
@@ -208,3 +247,4 @@ Los análisis se escribieron y ejecutaron con ayuda de Claude (Anthropic) como a
 - **Código** (`analisis/`): [MIT](LICENSE).
 - **Informes, textos, figuras y resultados:** [CC BY 4.0](LICENSE-CC-BY-4.0.md).
 - **Fotografías:** Biblioteca Nacional de España, CC BY 4.0.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).
