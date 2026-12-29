@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1530).
+**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.md).** It gathers all the letters in historical order, with [the context and the people of this one](https://github.com/coforfe/cartas-cifradas/blob/main/README.md#carta-1530).
 
 > **Status: the key has been found and tested, and both letters can be read through.** The key was taken from the April letter alone and tested on the July letter, which had been set aside unread. A few signs remain doubtful and one date is unread. It still needs review by an expert. [The reading is here](lectura_carta_1530.en.md).
 

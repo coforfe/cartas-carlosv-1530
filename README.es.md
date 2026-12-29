@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1530).
+**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).** Allí están todas las cartas por orden histórico, con [el contexto y los personajes de esta](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1530).
 
 > **Estado: la clave está encontrada y comprobada, y las dos cartas se leen de corrido.** La clave se sacó solo de la carta de abril y se comprobó en la de julio, que se había guardado aparte sin mirar. Quedan algunos signos dudosos y una fecha sin leer. Falta que lo revise una persona experta. [Aquí está la lectura](lectura_carta_1530.md).
 
