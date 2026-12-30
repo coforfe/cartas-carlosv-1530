@@ -126,6 +126,16 @@ salida en `resultados/edicion_v3_abril.txt` y `resultados/edicion_v3_julio.txt`.
 - La primera lectura normalizaba la ortografía sin decirlo y completaba letras sin marcarlas. Ahora se declara y se marca.
 - **Límite:** lo ha revisado el mismo lector, que ya conocía la lectura.
 
+## Prueba 4 · los signos que corta el pliegue, por la forma (2026-12-30, carta de abril)
+
+- **Scripts:** `analisis/cortados_abril.py`, `analisis/cortados_abril_plantilla.html`, `analisis/cortados_abril_cuenta.py`. Semilla: 20300004.
+- **Regla, escrita antes (commit 4fdbf4b):** `resultados/cortados_abril_regla.md`. Una persona que no conoce la clave elige en una cartilla de 31 signos. Vale si acierta 8 de los 10 controles.
+- **Resultados:** `resultados/cortados_abril_persona.txt`, `cortados_abril_lector_a.txt`, `cortados_abril_solucion.json`, `cortados_abril_cuenta.txt`.
+
+**Resultado: no vale.** La persona acertó 3 de los 10 controles; en otros 5 respondió que no se veía lo suficiente. En los sitios coincidió con la lectura en 6 de 21, que no se cuentan. Un lector automático, que no decide, acertó 7 de 10 controles y 13 de 21 sitios: tampoco llega. **Ningún hueco cambia.** El recuento sigue igual.
+
+**Límite.** Los controles son signos enteros a los que se dejó a la vista la mitad: puede que fuera una prueba demasiado dura para una foto con tan poco detalle. No se repite con una regla más blanda, porque los sitios ya están vistos. Lo que hace falta son fotos con más detalle y el tomo más abierto.
+
 ## Página de GitHub (2026-12-25)
 
 Publicada el 2026-12-25: README en inglés y en español, tres figuras recortadas de las fotos de la BNE, la clave generada desde la tabla de edición y las licencias

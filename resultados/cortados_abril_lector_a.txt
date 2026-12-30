@@ -1,0 +1,2 @@
+# Lector automático a ciegas (sesión de Claude, 2026-12-30): sin clave ni lectura; solo las láminas de SALIDA/ciego. No decide (véase la regla).
+CORTADOS 1:27 2:21 3:21 4:6 5:- 6:13 7:28 8:14 9:28 10:16 11:- 12:15 13:31 14:28 15:23 16:9 17:- 18:8 19:16 20:27 21:3 22:20 23:- 24:- 25:10 26:3 27:28 28:31 29:3 30:- 31:8

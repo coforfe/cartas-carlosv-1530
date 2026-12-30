@@ -31,7 +31,7 @@ Este es un estudio histórico y lingüístico de documentos de hace casi 500 añ
 ### Lo que no sabemos
 
 - **Algunos signos** tienen un valor dudoso o deducido solo por el sentido, marcados con «(?)» o entre corchetes. Una fecha sigue sin leer.
-- **Lo que tapa el margen interior.** Algunas líneas pierden una letra al final; lo que ponemos entre [ ] es nuestro.
+- **Lo que tapa el margen interior.** Algunas líneas pierden una letra al final; lo que ponemos entre [ ] es nuestro. Hemos probado a reconocer por la forma los signos cortados y no se puede con estas fotos (prueba 4).
 - **Cuánto falla la transcripción.** La hizo y la repasó el mismo lector, un modelo de Claude.
 
 Es un proyecto hermano de las cartas de Londres de [1687](https://github.com/coforfe/carta-londres-1687) y [1624](https://github.com/coforfe/carta-londres-1624), la de [París de 1575](https://github.com/coforfe/carta-paris-1575), las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y el [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte).
@@ -191,13 +191,15 @@ La tabla sellada y las pruebas no cambian.
 | 1 | ¿Una letra por signo, con la búsqueda sencilla? (abril) | **No sale texto**: la búsqueda cae en un falso óptimo; el control positivo sí funcionaba |
 | 2 | ¿Letras, o letras y sílabas, con una búsqueda que castiga frecuencias impropias? (abril) | **Letras: sí**. Cobertura 0,70; hacía falta 0,50. La variante con sílabas no pasó sus controles |
 | 3 | ¿Lee la tabla sellada de abril la carta de julio, reservada? | **Sí**: cobertura 0,61; hacía falta 0,50, y con los signos barajados da 0,16 |
+| 4 | ¿Se reconocen por la forma los signos que corta el pliegue? (abril, 21 sitios) | **No, con estas fotos.** La persona que hizo la prueba acertó 3 de los 10 controles; hacían falta 8. Esos sitios siguen como huecos |
 
 ## Lo siguiente
 
-1. Que una persona experta en paleografía o en la época revise la lectura.
-2. Una segunda transcripción independiente, a ser posible humana.
-3. Transcribir también lo que va en claro al principio y al final de la carta de abril.
-4. Buscar la clave de la época entre las reunidas por W. Luo para las cifras de Carlos V e Isabel de Portugal (1530-1539), por si coincide.
+1. Fotos con más detalle y el tomo más abierto, para ver los finales de renglón que tapa el pliegue.
+2. Que una persona experta en paleografía o en la época revise la lectura.
+3. Una segunda transcripción independiente, a ser posible humana.
+4. Transcribir también lo que va en claro al principio y al final de la carta de abril.
+5. Buscar la clave de la época entre las reunidas por W. Luo para las cifras de Carlos V e Isabel de Portugal (1530-1539), por si coincide.
 
 ## Límites
 
@@ -217,6 +219,7 @@ La tabla sellada y las pruebas no cambian.
 | [`resultados/transcripcion_v1_abril.txt`](resultados/transcripcion_v1_abril.txt) | Los signos de la carta de abril, línea a línea |
 | [`resultados/transcripcion_v1_julio.txt`](resultados/transcripcion_v1_julio.txt) | Los signos de la carta de julio, línea a línea |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Cómo se escribió cada signo |
+| [`resultados/cortados_abril_regla.md`](resultados/cortados_abril_regla.md), [`cortados_abril_cuenta.txt`](resultados/cortados_abril_cuenta.txt) | La prueba 4: la regla, escrita antes, y la cuenta |
 | [`analisis/tabla_1530.py`](analisis/tabla_1530.py) | La tabla sellada con que se hizo la prueba 3 |
 | [`analisis/edicion_1530_v3.py`](analisis/edicion_1530_v3.py) | La tabla de edición, con los cambios posteriores ([v2](analisis/edicion_1530.py), la de la primera lectura) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de las fotos: URL, fecha, licencia y SHA-256 |

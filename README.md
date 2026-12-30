@@ -31,7 +31,7 @@ This is a historical and linguistic study of documents almost 500 years old. "Ci
 ### What we do not know
 
 - **Some signs** have a doubtful value, or one deduced only from the sense, marked "(?)" or in brackets. One date is still unread.
-- **What the inner margin hides.** Some lines lose a letter at the end; what we put in [ ] is ours.
+- **What the inner margin hides.** Some lines lose a letter at the end; what we put in [ ] is ours. We tried to recognise the cut signs by their shape, and it cannot be done with these photos (test 4).
 - **How often the transcription is wrong.** It was made and checked by the same reader, a Claude model.
 
 A sister project of the London letters of [1687](https://github.com/coforfe/carta-londres-1687) and [1624](https://github.com/coforfe/carta-londres-1624), the [Paris letter of 1575](https://github.com/coforfe/carta-paris-1575), the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and the [Libro Mudo del Sacromonte](https://github.com/coforfe/libro-mudo-sacromonte).
@@ -191,13 +191,15 @@ The sealed table and the tests do not change.
 | 1 | One letter per sign, with the simple search? (April) | **No text**: the search falls into a false optimum; the positive control did work |
 | 2 | Letters, or letters and syllables, with a search that penalises un-Spanish letter frequencies? (April) | **Letters: yes**. Coverage 0.70; 0.50 required. The syllable variant failed its controls |
 | 3 | Does the sealed April table read the reserved July letter? | **Yes**: coverage 0.61; 0.50 required, and shuffled signs give 0.16 |
+| 4 | Can the signs cut by the fold be recognised by their shape? (April, 21 places) | **Not with these photos.** The person who took the test got 3 of the 10 controls right; 8 were required. Those places remain gaps |
 
 ## Next steps
 
-1. Review of the reading by an expert in palaeography or in the period.
-2. A second, independent transcription, preferably by a person.
-3. Transcribe also the clear text at the start and end of the April letter.
-4. Look for the original key among those collected by W. Luo for the ciphers of Charles V and Isabella of Portugal (1530-1539), in case it matches.
+1. Photos with more detail and the volume opened wider, to see the line ends hidden by the fold.
+2. Review of the reading by an expert in palaeography or in the period.
+3. A second, independent transcription, preferably by a person.
+4. Transcribe also the clear text at the start and end of the April letter.
+5. Look for the original key among those collected by W. Luo for the ciphers of Charles V and Isabella of Portugal (1530-1539), in case it matches.
 
 ## Limits
 
@@ -217,6 +219,7 @@ The sealed table and the tests do not change.
 | [`resultados/transcripcion_v1_abril.txt`](resultados/transcripcion_v1_abril.txt) | The signs of the April letter, line by line |
 | [`resultados/transcripcion_v1_julio.txt`](resultados/transcripcion_v1_julio.txt) | The signs of the July letter, line by line |
 | [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | How each sign was written (Spanish) |
+| [`resultados/cortados_abril_regla.md`](resultados/cortados_abril_regla.md), [`cortados_abril_cuenta.txt`](resultados/cortados_abril_cuenta.txt) | Test 4: the rule, written beforehand, and the count (Spanish) |
 | [`analisis/tabla_1530.py`](analisis/tabla_1530.py) | The sealed table used in test 3 |
 | [`analisis/edicion_1530_v3.py`](analisis/edicion_1530_v3.py) | The edition table, with the later changes ([v2](analisis/edicion_1530.py), used for the first reading) |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origin of the photos: URL, date, licence and SHA-256 |

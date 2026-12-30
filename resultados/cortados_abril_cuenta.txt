@@ -1,0 +1,67 @@
+PERSONA
+457v.07   pide e       elegido e         SI
+457v.27   pide #/H/0   elegido H         SI
+458r.08   pide q       elegido q         SI
+458r.13   pide D       elegido D         SI
+458r.23   pide m/P     elegido M         no
+458v.08   pide M/N     elegido M         SI
+458v.11   pide Ln      elegido L         no
+458v.12   pide H/#/0   elegido A         no
+458v.20   pide x       elegido E         no
+458v.21   pide e/p     elegido no se ve  no
+458v.23   pide F       elegido no se ve  no
+458v.26   pide M/N     elegido no se ve  no
+459r.02   pide 8       elegido no se ve  no
+459v.21   pide M/N     elegido no se ve  no
+459v.22   pide q       elegido q         SI
+459v.23   pide e/p     elegido no se ve  no
+459v.32   pide e/p     elegido D         no
+460v.12   pide x       elegido no se ve  no
+460v.15a  pide 0/#/H   elegido L         no
+460v.15b  pide L       elegido no se ve  no
+460v.16   pide F       elegido no se ve  no
+c1        pide F       elegido no se ve  no
+c10       pide M       elegido N         no
+c2        pide q       elegido no se ve  no
+c3        pide A       elegido A         SI
+c4        pide x       elegido #         no
+c5        pide 3       elegido no se ve  no
+c6        pide #       elegido #         SI
+c7        pide I       elegido I         SI
+c8        pide e       elegido no se ve  no
+c9        pide O       elegido no se ve  no
+controles 3 de 10 (hacen falta 8); sitios 6 de 21; la prueba NO VALE
+
+LECTOR AUTOMATICO A (no decide)
+457v.07   pide e       elegido e         SI
+457v.27   pide #/H/0   elegido #         SI
+458r.08   pide q       elegido q         SI
+458r.13   pide D       elegido D         SI
+458r.23   pide m/P     elegido m         SI
+458v.08   pide M/N     elegido m         no
+458v.11   pide Ln      elegido L         no
+458v.12   pide H/#/0   elegido H         SI
+458v.20   pide x       elegido x         SI
+458v.21   pide e/p     elegido no se ve  no
+458v.23   pide F       elegido no se ve  no
+458v.26   pide M/N     elegido N         SI
+459r.02   pide 8       elegido 8         SI
+459v.21   pide M/N     elegido no se ve  no
+459v.22   pide q       elegido q         SI
+459v.23   pide e/p     elegido no se ve  no
+459v.32   pide e/p     elegido x         no
+460v.12   pide x       elegido x         SI
+460v.15a  pide 0/#/H   elegido 0         SI
+460v.15b  pide L       elegido L         SI
+460v.16   pide F       elegido no se ve  no
+c1        pide F       elegido F         SI
+c10       pide M       elegido m         no
+c2        pide q       elegido no se ve  no
+c3        pide A       elegido A         SI
+c4        pide x       elegido x         SI
+c5        pide 3       elegido 3         SI
+c6        pide #       elegido #         SI
+c7        pide I       elegido I         SI
+c8        pide e       elegido e         SI
+c9        pide O       elegido 0         no
+controles 7 de 10 (hacen falta 8); sitios 13 de 21; la prueba NO VALE
